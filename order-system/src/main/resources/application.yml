@@ -1,0 +1,9 @@
+server:
+  port: 8080
+
+order:
+  tax:
+    rate: 0.0825
+  expiration:
+    timeout: 2m
+    check-interval: 15s
